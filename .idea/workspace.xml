@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b19d7ef2-01de-4387-971b-678d931f4351" name="Changes" comment="Add new image assets: grandcup.png and p2enjoy.svg&#10;&#10;This commit introduces two new image assets to the project. The grandcup.png file is added as a PNG image, and p2enjoy.svg is included as an SVG, likely intended for use in the public-facing parts of the web app.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+    </option>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Pull.Settings">
+    <option name="OPTIONS">
+      <set>
+        <option value="REBASE" />
+      </set>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;martinobettucci&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:boonty-io/lottery.git&quot;,
+    &quot;accountId&quot;: &quot;6460f207-afb9-4b31-a8b6-c6ddb6883ea3&quot;
+  }
+}</component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider"><![CDATA[{
+  "isMigrated": true
+}]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2rZtyFKeMv5q4NKlord0BpvNPNF" />
+  <component name="ProjectViewState">
+    <option name="compactDirectories" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showMembers" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "HTTP Request.All in createBigRaffle.executor": "Run",
+    "HTTP Request.createBigRaffle | #1.executor": "Run",
+    "HTTP Request.createRaffle | #1.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "full.screen.before.presentation.mode": "false",
+    "git-widget-placeholder": "main",
+    "ignore_missing_gitignore": "true",
+    "javascript.nodejs.core.library.configured.version": "21.7.0",
+    "javascript.nodejs.core.library.typings.version": "22.13.11",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/martino/WebstormProjects/lottery/web-app/public",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "node",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "/mnt/c/Users/P2Enjoy/WebstormProjects/lottery/web-app/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RdControllerToolWindowsLayoutState" isNewUi="true">
+    <layout>
+      <window_info id="Bookmarks" side_tool="true" />
+      <window_info id="Merge Requests" />
+      <window_info id="Commit_Guest" show_stripe_button="false" />
+      <window_info id="Pull Requests" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.26801407" />
+      <window_info id="Commit" order="1" weight="0.25" />
+      <window_info id="Structure" order="2" side_tool="true" weight="0.25" />
+      <window_info anchor="bottom" id="Database Changes" />
+      <window_info anchor="bottom" id="TypeScript" />
+      <window_info anchor="bottom" id="TODO" />
+      <window_info anchor="bottom" id="File Transfer" />
+      <window_info anchor="bottom" id="Version Control" order="0" weight="0.42541707" />
+      <window_info anchor="bottom" id="Problems" order="1" />
+      <window_info anchor="bottom" id="Problems View" order="2" weight="0.42541707" />
+      <window_info active="true" anchor="bottom" id="Terminal" order="3" visible="true" weight="0.42541707" />
+      <window_info anchor="bottom" id="Services" order="4" weight="0.42541707" />
+      <window_info anchor="right" id="PR AI Assistant" />
+      <window_info anchor="right" id="Endpoints" />
+      <window_info anchor="right" id="Coverage" side_tool="true" />
+      <window_info anchor="right" content_ui="combo" id="Notifications" order="0" weight="0.25" />
+      <window_info anchor="right" id="AIAssistant" order="1" weight="0.25" />
+      <window_info anchor="right" id="Database" order="2" weight="0.25" />
+      <window_info anchor="right" id="Gradle" order="3" weight="0.25" />
+      <window_info anchor="right" id="Maven" order="4" weight="0.25" />
+    </layout>
+  </component>
+  <component name="ReactDesignerToolWindowState">
+    <option name="myId2Visible">
+      <map>
+        <entry key="com.intellij.reactbuddy.reactComponents" value="false" />
+        <entry key="com.intellij.reactbuddy.reactInspector" value="false" />
+        <entry key="com.intellij.reactbuddy.storybook" value="false" />
+      </map>
+    </option>
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/web-app/public" />
+      <recent name="$PROJECT_DIR$/web-app/mock" />
+      <recent name="$PROJECT_DIR$/app/resources/players" />
+      <recent name="$PROJECT_DIR$/app" />
+      <recent name="$PROJECT_DIR$/app/resources" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/web-app/src/app" />
+      <recent name="$PROJECT_DIR$/app/ai" />
+      <recent name="$PROJECT_DIR$/app/resources/foreground" />
+      <recent name="$PROJECT_DIR$/app/resources/players" />
+      <recent name="$PROJECT_DIR$/app/resources" />
+    </key>
+  </component>
+  <component name="RunManager" selected="HTTP Request.createRaffle | #1">
+    <configuration name="All in createBigRaffle" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" path="$PROJECT_DIR$/web-app/mock/createBigRaffle.http">
+      <method v="2" />
+    </configuration>
+    <configuration name="createBigRaffle | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/web-app/mock/createBigRaffle.http" executionIdentifier="#1" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="createRaffle | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/web-app/mock/createRaffle.http" executionIdentifier="#1" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="HTTP Request.createRaffle | #1" />
+        <item itemvalue="HTTP Request.createBigRaffle | #1" />
+        <item itemvalue="HTTP Request.All in createBigRaffle" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-WS-251.27812.50" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b19d7ef2-01de-4387-971b-678d931f4351" name="Changes" comment="" />
+      <created>1736778677451</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1736778677451</updated>
+      <workItem from="1736778678611" duration="11781000" />
+      <workItem from="1736849467847" duration="19787000" />
+      <workItem from="1737019091786" duration="11152000" />
+      <workItem from="1737070307369" duration="48791000" />
+      <workItem from="1738940748582" duration="845000" />
+      <workItem from="1742573654082" duration="5234000" />
+      <workItem from="1767880974917" duration="12000" />
+    </task>
+    <task id="LOCAL-00001" summary="Refactor Counter to BoontyRaffle with added functionality&#10;&#10;Replaced the Counter contract with a new Raffle implementation, enabling deterministic and efficient raffle draws with ordered prize allocation. Updated test, script, and README files accordingly to reflect the new contract and its functionality. Removed unused Counter-related files.">
+      <option name="closed" value="true" />
+      <created>1736783835666</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1736783835666</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Add new image assets for web app resources  &#10;&#10;This commit adds a variety of new image assets, including backgrounds, players, foregrounds, and middlegrounds to the web app resources directory. These assets seem to be intended for graphical enhancements or expanded visual content in the application.">
+      <option name="closed" value="true" />
+      <created>1736790416099</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1736790416099</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Rename and reorganize image assets for web app  &#10;&#10;This commit renames and relocates existing image assets to a more structured format within the resources directory. Categories include backgrounds, players, foregrounds, and middlegrounds, improving clarity and maintainability. Additionally, new image assets have been added to support enhanced graphical features in the application.&#10;&#10;PROTOTYPE OF THE REPLAY RACING APP">
+      <option name="closed" value="true" />
+      <created>1736935053353</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1736935053353</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Remove unused components and refactor race logic&#10;&#10;This commit removes obsolete components like `MyComponent` and `RacerRanking`, simplifying the codebase. Additionally, race-related components and hooks have been refactored to streamline functionality while improving type handling via `DuckTelemetry`. Configuration files were also updated to align with the revised project structure.">
+      <option name="closed" value="true" />
+      <created>1736936115766</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1736936115766</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Remove unused assets and demoDuckRace related files.&#10;&#10;Deleted a large volume of unused assets, including background, foreground, fullsets, middleground, and player images. Also removed demoDuckRace application files, such as components, configuration, and types, as they are no longer required.">
+      <option name="closed" value="true" />
+      <created>1737032451608</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1737032451608</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Update player assets and add PlayerExtractor notebook&#10;&#10;Replaced all player image assets and deleted obsolete files. Introduced a new PlayerExtractor.ipynb notebook with functionality for object detection and segmentation using Grounding DINO and SAM models.">
+      <option name="closed" value="true" />
+      <created>1737099661689</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1737099661689</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Update .gitignore files and clean up workspace&#10;&#10;Expanded `.gitignore` in both `web-app` and `app` directories to include new patterns like `*autosave*` and virtual environment files. Additionally, removed outdated configurations and comments in `.idea/workspace.xml` to streamline the project setup.">
+      <option name="closed" value="true" />
+      <created>1737099817399</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1737099817399</updated>
+    </task>
+    <task id="LOCAL-00008" summary="&quot;Update player assets and add image processing notebooks&#10;&#10;Replaced player assets with new versions and removed obsolete files (players 68-71). Added 'AssetsGenerator.ipynb' and 'PostProcess.ipynb' for asset generation and processing, streamlining workflows. Cleaned up '.idea/workspace.xml' to remove redundancies.&quot;">
+      <option name="closed" value="true" />
+      <created>1737104780768</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1737104780768</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Replace contest ID mappings with contest name mappings.&#10;&#10;This refactor removes contest ID usage in favor of direct contest name mappings. It ensures a simpler and more efficient structure by eliminating unnecessary mappings, enhancing code readability, and reducing error-prone data handling.">
+      <option name="closed" value="true" />
+      <created>1737111497176</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1737111497176</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Update env variable names to use NEXT_PUBLIC prefix&#10;&#10;Renamed `RPC_URL` and `CONTRACT_ADDRESS` to include the `NEXT_PUBLIC` prefix for proper exposure in the Next.js frontend. This ensures compatibility with client-side access to these variables.">
+      <option name="closed" value="true" />
+      <created>1737111546532</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1737111546532</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Replace outdated audio files with optimized formats&#10;&#10;Removed deprecated .mp3 sound files and added equivalent .ogg versions for better performance and compatibility. Additionally, introduced new sound effects to enhance user experience and cleaned up unused assets.">
+      <option name="closed" value="true" />
+      <created>1737113426651</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1737113426651</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Add new graphical assets to resource folders&#10;&#10;Added background, foreground, and middleground images for use in the app's UI. These assets are organized into respective resource directories for better structure and accessibility.">
+      <option name="closed" value="true" />
+      <created>1737113446033</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1737113446033</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Add dynamic avatar handling and update assets  &#10;&#10;Introduced dynamic avatar assignment in `RaceLane` based on racer ID, providing unique player visuals. Added 67 new player images and removed outdated SVG assets, optimizing the public resources directory. Updated `.gitignore` and cleaned up unused code for better organization.">
+      <option name="closed" value="true" />
+      <created>1737124007875</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1737124007875</updated>
+    </task>
+    <task id="LOCAL-00014" summary="Add animations and new audio assets to race components&#10;&#10;Integrated dynamic animations using Framer Motion in `RaceLane` and `RaceTelemetry` for smoother visual effects. Added new sound effects (.ogg files) to enhance the user experience and updated `package.json` to include the Framer Motion library. Improved overall code readability and resource optimization.">
+      <option name="closed" value="true" />
+      <created>1737126721643</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1737126721643</updated>
+    </task>
+    <task id="LOCAL-00015" summary="Update assets and enhance race presentation&#10;&#10;Added new background music, visual assets, and participant data updates. Adjusted audio file references and improved race lane visuals with avatars and dynamic icons.">
+      <option name="closed" value="true" />
+      <created>1737144426521</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1737144426521</updated>
+    </task>
+    <task id="LOCAL-00016" summary="Remove unused local storage code and update raffle handling&#10;&#10;Deleted unused localStorage-related constants and hooks to improve code maintainability and remove dead code. Enhanced BoontyRaffle tests for functionality while introducing shuffling improvements. Additional adjustments made to assets, UI elements, and mocked API to support new raffle logic.">
+      <option name="closed" value="true" />
+      <created>1737979453555</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1737979453555</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="d23a6e17-86de-42da-b6fd-8c1d070a354d" value="TOOL_WINDOW" />
+        <entry key="22677a02-88fe-4195-abda-cc030cb17caa" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="22677a02-88fe-4195-abda-cc030cb17caa">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                  <entry key="structure">
+                    <value>
+                      <list>
+                        <option value="dir:/home/martino/WebstormProjects/lottery/web-app/src/components" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+              <option name="SHOW_ONLY_AFFECTED_CHANGES" value="true" />
+            </State>
+          </value>
+        </entry>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+        <entry key="d23a6e17-86de-42da-b6fd-8c1d070a354d">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                  <entry key="roots">
+                    <value>
+                      <list>
+                        <option value="$PROJECT_DIR$" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+              <option name="SHOW_ONLY_AFFECTED_CHANGES" value="true" />
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Default Contract" />
+    <MESSAGE value="Refactor Counter to BoontyRaffle with added functionality&#10;&#10;Replaced the Counter contract with a new Raffle implementation, enabling deterministic and efficient raffle draws with ordered prize allocation. Updated test, script, and README files accordingly to reflect the new contract and its functionality. Removed unused Counter-related files." />
+    <MESSAGE value="Add new image assets for web app resources  &#10;&#10;This commit adds a variety of new image assets, including backgrounds, players, foregrounds, and middlegrounds to the web app resources directory. These assets seem to be intended for graphical enhancements or expanded visual content in the application." />
+    <MESSAGE value="Rename and reorganize image assets for web app  &#10;&#10;This commit renames and relocates existing image assets to a more structured format within the resources directory. Categories include backgrounds, players, foregrounds, and middlegrounds, improving clarity and maintainability. Additionally, new image assets have been added to support enhanced graphical features in the application.&#10;&#10;PROTOTYPE OF THE REPLAY RACING APP" />
+    <MESSAGE value="Remove unused components and refactor race logic&#10;&#10;This commit removes obsolete components like `MyComponent` and `RacerRanking`, simplifying the codebase. Additionally, race-related components and hooks have been refactored to streamline functionality while improving type handling via `DuckTelemetry`. Configuration files were also updated to align with the revised project structure." />
+    <MESSAGE value="Remove unused assets and demoDuckRace related files.&#10;&#10;Deleted a large volume of unused assets, including background, foreground, fullsets, middleground, and player images. Also removed demoDuckRace application files, such as components, configuration, and types, as they are no longer required." />
+    <MESSAGE value="Update player assets and add PlayerExtractor notebook&#10;&#10;Replaced all player image assets and deleted obsolete files. Introduced a new PlayerExtractor.ipynb notebook with functionality for object detection and segmentation using Grounding DINO and SAM models." />
+    <MESSAGE value="Update .gitignore files and clean up workspace&#10;&#10;Expanded `.gitignore` in both `web-app` and `app` directories to include new patterns like `*autosave*` and virtual environment files. Additionally, removed outdated configurations and comments in `.idea/workspace.xml` to streamline the project setup." />
+    <MESSAGE value="&quot;Update player assets and add image processing notebooks&#10;&#10;Replaced player assets with new versions and removed obsolete files (players 68-71). Added 'AssetsGenerator.ipynb' and 'PostProcess.ipynb' for asset generation and processing, streamlining workflows. Cleaned up '.idea/workspace.xml' to remove redundancies.&quot;" />
+    <MESSAGE value="Remove legacy contest-related APIs and improve race simulation&#10;&#10;Removed outdated API routes, unused contest-based files, and redundant contract mappings to streamline the codebase. Enhanced `RaceTelemetry` simulation with ranking logic and dynamic positioning. Improved maintainability by centralizing contest state and reducing unnecessary dependencies." />
+    <MESSAGE value="Replace contest ID mappings with contest name mappings.&#10;&#10;This refactor removes contest ID usage in favor of direct contest name mappings. It ensures a simpler and more efficient structure by eliminating unnecessary mappings, enhancing code readability, and reducing error-prone data handling." />
+    <MESSAGE value="Update env variable names to use NEXT_PUBLIC prefix&#10;&#10;Renamed `RPC_URL` and `CONTRACT_ADDRESS` to include the `NEXT_PUBLIC` prefix for proper exposure in the Next.js frontend. This ensures compatibility with client-side access to these variables." />
+    <MESSAGE value="Replace outdated audio files with optimized formats&#10;&#10;Removed deprecated .mp3 sound files and added equivalent .ogg versions for better performance and compatibility. Additionally, introduced new sound effects to enhance user experience and cleaned up unused assets." />
+    <MESSAGE value="Add new graphical assets to resource folders&#10;&#10;Added background, foreground, and middleground images for use in the app's UI. These assets are organized into respective resource directories for better structure and accessibility." />
+    <MESSAGE value="Add dynamic avatar handling and update assets  &#10;&#10;Introduced dynamic avatar assignment in `RaceLane` based on racer ID, providing unique player visuals. Added 67 new player images and removed outdated SVG assets, optimizing the public resources directory. Updated `.gitignore` and cleaned up unused code for better organization." />
+    <MESSAGE value="Add animations and new audio assets to race components&#10;&#10;Integrated dynamic animations using Framer Motion in `RaceLane` and `RaceTelemetry` for smoother visual effects. Added new sound effects (.ogg files) to enhance the user experience and updated `package.json` to include the Framer Motion library. Improved overall code readability and resource optimization." />
+    <MESSAGE value="Update assets and enhance race presentation&#10;&#10;Added new background music, visual assets, and participant data updates. Adjusted audio file references and improved race lane visuals with avatars and dynamic icons." />
+    <MESSAGE value="Remove unused local storage code and update raffle handling&#10;&#10;Deleted unused localStorage-related constants and hooks to improve code maintainability and remove dead code. Enhanced BoontyRaffle tests for functionality while introducing shuffling improvements. Additional adjustments made to assets, UI elements, and mocked API to support new raffle logic." />
+    <MESSAGE value="Add new image assets: grandcup.png and p2enjoy.svg&#10;&#10;This commit introduces two new image assets to the project. The grandcup.png file is added as a PNG image, and p2enjoy.svg is included as an SVG, likely intended for use in the public-facing parts of the web app." />
+    <option name="LAST_COMMIT_MESSAGE" value="Add new image assets: grandcup.png and p2enjoy.svg&#10;&#10;This commit introduces two new image assets to the project. The grandcup.png file is added as a PNG image, and p2enjoy.svg is included as an SVG, likely intended for use in the public-facing parts of the web app." />
+  </component>
+</project>

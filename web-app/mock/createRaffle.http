@@ -1,0 +1,22 @@
+POST http://localhost:3000/api/raffle
+
+{
+  "name": "Raffle3",
+  "prizes": [
+    {
+      "name": "Prize 2",
+      "premiumLevel": 2
+    },
+    {
+      "name": "Prize 1",
+      "premiumLevel": 1
+    }
+  ],
+  "participants": [
+    "ed192842a2fc",
+    "97026271dcda",
+    "955807affbfd",
+    "d7429a0bc1a6",
+    "d1c539b45af9"
+  ]
+}

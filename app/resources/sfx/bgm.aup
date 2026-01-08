@@ -1,0 +1,165 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE project PUBLIC "-//audacityproject-1.3.0//DTD//EN" "http://audacity.sourceforge.net/xml/audacityproject-1.3.0.dtd" >
+<project xmlns="http://audacity.sourceforge.net/xml/" projname="bgm_data" version="1.3.0" audacityversion="2.4.2" sel0="29.9471903030" sel1="32.8958986364" vpos="0" h="0.0000000000" zoom="58.6699447334" rate="48000.0" snapto="off" selectionformat="hh:mm:ss + milliseconds" frequencyformat="Hz" bandwidthformat="octaves">
+	<tags>
+		<tag name="encoder" value="Lavc58.134.100 libvorbis"/>
+		<tag name="title" value="Splash Quack"/>
+		<tag name="artist" value="Boonty"/>
+	</tags>
+	<wavetrack name="bgfx" isSelected="0" height="150" minimized="0" channel="0" linked="1" mute="0" solo="0" rate="44100" gain="1.0" pan="0.0" colorindex="0">
+		<waveclip offset="0.00000000" colorindex="0">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="1446950">
+				<waveblock start="0">
+					<simpleblockfile filename="eff1f20d.au" len="262144" min="-0.077728" max="0.080109" rms="0.016835"/>
+				</waveblock>
+				<waveblock start="262144">
+					<simpleblockfile filename="eff1fd82.au" len="262144" min="-0.18042" max="0.196381" rms="0.01764"/>
+				</waveblock>
+				<waveblock start="524288">
+					<simpleblockfile filename="eff1f117.au" len="262144" min="-0.111572" max="0.143005" rms="0.017215"/>
+				</waveblock>
+				<waveblock start="786432">
+					<simpleblockfile filename="eff1fbe3.au" len="262144" min="-0.080139" max="0.082886" rms="0.017479"/>
+				</waveblock>
+				<waveblock start="1048576">
+					<simpleblockfile filename="eff1f6fc.au" len="262144" min="-0.089661" max="0.094849" rms="0.017288"/>
+				</waveblock>
+				<waveblock start="1310720">
+					<simpleblockfile filename="eff1fec0.au" len="136230" min="-0.097473" max="0.120963" rms="0.010377"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="bgfx" isSelected="0" height="150" minimized="0" channel="1" linked="0" mute="0" solo="0" rate="44100" gain="1.0" pan="0.0" colorindex="0">
+		<waveclip offset="0.00000000" colorindex="0">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="1446950">
+				<waveblock start="0">
+					<simpleblockfile filename="eff1f673.au" len="262144" min="-0.124878" max="0.105927" rms="0.019267"/>
+				</waveblock>
+				<waveblock start="262144">
+					<simpleblockfile filename="eff1fe87.au" len="262144" min="-0.106201" max="0.105499" rms="0.018531"/>
+				</waveblock>
+				<waveblock start="524288">
+					<simpleblockfile filename="eff1fbd4.au" len="262144" min="-0.128143" max="0.106171" rms="0.019693"/>
+				</waveblock>
+				<waveblock start="786432">
+					<simpleblockfile filename="eff1f93f.au" len="262144" min="-0.100616" max="0.085876" rms="0.019112"/>
+				</waveblock>
+				<waveblock start="1048576">
+					<simpleblockfile filename="eff1f701.au" len="262144" min="-0.095551" max="0.089417" rms="0.018937"/>
+				</waveblock>
+				<waveblock start="1310720">
+					<simpleblockfile filename="eff1fbf5.au" len="136230" min="-0.118103" max="0.098419" rms="0.010122"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="sndfx2" isSelected="0" height="150" minimized="0" channel="0" linked="1" mute="0" solo="0" rate="44100" gain="0.125893" pan="0.0" colorindex="0">
+		<waveclip offset="0.00000000" colorindex="0">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="1446950">
+				<waveblock start="0">
+					<simpleblockfile filename="eff1f0bb.au" len="262144" min="-0.884399" max="0.745667" rms="0.097349"/>
+				</waveblock>
+				<waveblock start="262144">
+					<simpleblockfile filename="eff1f178.au" len="262144" min="-0.86499" max="0.881378" rms="0.162265"/>
+				</waveblock>
+				<waveblock start="524288">
+					<simpleblockfile filename="eff1ff0f.au" len="262144" min="-0.937378" max="0.911072" rms="0.114849"/>
+				</waveblock>
+				<waveblock start="786432">
+					<simpleblockfile filename="eff1f82f.au" len="262144" min="-0.889282" max="0.833649" rms="0.093995"/>
+				</waveblock>
+				<waveblock start="1048576">
+					<simpleblockfile filename="eff1fb6b.au" len="262144" min="-0.721191" max="0.781189" rms="0.065125"/>
+				</waveblock>
+				<waveblock start="1310720">
+					<simpleblockfile filename="eff1f764.au" len="136230" min="-0.650919" max="0.765617" rms="0.049781"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="sndfx2" isSelected="0" height="150" minimized="0" channel="1" linked="0" mute="0" solo="0" rate="44100" gain="0.125893" pan="0.0" colorindex="0">
+		<waveclip offset="0.00000000" colorindex="0">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="1446950">
+				<waveblock start="0">
+					<simpleblockfile filename="eff1ff19.au" len="262144" min="-0.485321" max="0.520416" rms="0.047305"/>
+				</waveblock>
+				<waveblock start="262144">
+					<simpleblockfile filename="eff1f7cd.au" len="262144" min="-0.801697" max="0.749268" rms="0.109669"/>
+				</waveblock>
+				<waveblock start="524288">
+					<simpleblockfile filename="eff1f647.au" len="262144" min="-0.716614" max="0.707947" rms="0.083978"/>
+				</waveblock>
+				<waveblock start="786432">
+					<simpleblockfile filename="eff1f162.au" len="262144" min="-0.730011" max="0.644135" rms="0.079394"/>
+				</waveblock>
+				<waveblock start="1048576">
+					<simpleblockfile filename="eff1f048.au" len="262144" min="-0.712433" max="0.766144" rms="0.051796"/>
+				</waveblock>
+				<waveblock start="1310720">
+					<simpleblockfile filename="eff1f295.au" len="136230" min="-0.557188" max="0.604422" rms="0.040187"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="jingle" isSelected="0" height="150" minimized="0" channel="0" linked="1" mute="0" solo="0" rate="48000" gain="0.316228" pan="0.0" colorindex="0">
+		<waveclip offset="0.00000000" colorindex="0">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="1574912">
+				<waveblock start="0">
+					<simpleblockfile filename="eff1fc7b.au" len="262144" min="-0.755904" max="0.824677" rms="0.133298"/>
+				</waveblock>
+				<waveblock start="262144">
+					<simpleblockfile filename="eff1f37e.au" len="262144" min="-0.880859" max="0.897644" rms="0.205774"/>
+				</waveblock>
+				<waveblock start="524288">
+					<simpleblockfile filename="eff1f987.au" len="262144" min="-0.840607" max="0.930695" rms="0.219727"/>
+				</waveblock>
+				<waveblock start="786432">
+					<simpleblockfile filename="eff1f5a0.au" len="262144" min="-0.903809" max="0.903625" rms="0.199283"/>
+				</waveblock>
+				<waveblock start="1048576">
+					<simpleblockfile filename="eff1f920.au" len="262144" min="-0.909607" max="0.899109" rms="0.208837"/>
+				</waveblock>
+				<waveblock start="1310720">
+					<simpleblockfile filename="eff1f916.au" len="262144" min="-0.846069" max="0.774811" rms="0.165199"/>
+				</waveblock>
+				<waveblock start="1572864">
+					<simpleblockfile filename="eff1f829.au" len="2048" min="-0.005324" max="0.004417" rms="0.000822"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="jingle" isSelected="0" height="150" minimized="0" channel="1" linked="0" mute="0" solo="0" rate="48000" gain="0.316228" pan="0.0" colorindex="0">
+		<waveclip offset="0.00000000" colorindex="0">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="1574912">
+				<waveblock start="0">
+					<simpleblockfile filename="eff1f33e.au" len="262144" min="-0.618548" max="0.655476" rms="0.103068"/>
+				</waveblock>
+				<waveblock start="262144">
+					<simpleblockfile filename="eff1f418.au" len="262144" min="-0.897003" max="0.850708" rms="0.158822"/>
+				</waveblock>
+				<waveblock start="524288">
+					<simpleblockfile filename="eff1f936.au" len="262144" min="-0.901703" max="0.834137" rms="0.175858"/>
+				</waveblock>
+				<waveblock start="786432">
+					<simpleblockfile filename="eff1f472.au" len="262144" min="-0.873505" max="0.933502" rms="0.188851"/>
+				</waveblock>
+				<waveblock start="1048576">
+					<simpleblockfile filename="eff1fdee.au" len="262144" min="-0.956116" max="0.957214" rms="0.1908"/>
+				</waveblock>
+				<waveblock start="1310720">
+					<simpleblockfile filename="eff1feff.au" len="262144" min="-0.63446" max="0.654083" rms="0.125957"/>
+				</waveblock>
+				<waveblock start="1572864">
+					<simpleblockfile filename="eff1fbfa.au" len="2048" min="-0.003356" max="0.002279" rms="0.000498"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+</project>

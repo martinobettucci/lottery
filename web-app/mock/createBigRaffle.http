@@ -1,0 +1,142 @@
+POST http://localhost:3000/api/raffle
+
+{
+  "name": "Raffle50",
+  "prizes": [
+    {
+      "name": "Prize 20",
+      "premiumLevel": 3
+    },
+    {
+      "name": "Prize 15",
+      "premiumLevel": 2
+    },
+    {
+      "name": "Prize 16",
+      "premiumLevel": 2
+    },
+    {
+      "name": "Prize 17",
+      "premiumLevel": 2
+    },
+    {
+      "name": "Prize 18",
+      "premiumLevel": 2
+    },
+    {
+      "name": "Prize 19",
+      "premiumLevel": 2
+    },
+    {
+      "name": "Prize 1",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 2",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 3",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 4",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 5",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 6",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 7",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 8",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 9",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 10",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 11",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 12",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 13",
+      "premiumLevel": 1
+    },
+    {
+      "name": "Prize 14",
+      "premiumLevel": 1
+    }
+  ],
+  "participants": [
+    "ed192842a2fc",
+    "97026271dcda",
+    "955807affbfd",
+    "d7429a0bc1a6",
+    "d1c539b45af9",
+    "a8f2e249923b",
+    "ea04b0dfb50e",
+    "b3f0721d44cf",
+    "bb2e7899b245",
+    "c7b0f5f63288",
+    "a9e1c40b0b4d",
+    "c8c1a0d6fd99",
+    "6b251998d585",
+    "f7f1c63c7b94",
+    "c97bcf7381ad",
+    "2d27a6cba4f5",
+    "68ac278a73fc",
+    "9d354e7ab80d",
+    "d5c4e8ef5ff5",
+    "573fc7d517b7",
+    "a2acfdedc7d5",
+    "4b3276f52f1a",
+    "f3e4f61d9e49",
+    "877ca8c9175b",
+    "8a7b5476bda9",
+    "f37fd47e2b1c",
+    "8acfa0f6c320",
+    "9bb9799eb7c2",
+    "fdd4bc5dbdf7",
+    "c1c0c2cfc9f4",
+    "93a9be6efab1",
+    "8269636e5be5",
+    "15b7458e890b",
+    "a57454f10a01",
+    "6dff08967919",
+    "2c56bde8e3b9",
+    "51345ca81016",
+    "d7d09969f89b",
+    "ad76f79b2a42",
+    "347ca3b2f1d1",
+    "548dc8e41a62",
+    "56a1b7845d85",
+    "3d27daec87a4",
+    "95c29a3ecb85",
+    "bb74210d53a4",
+    "fbd9b6cce7fa",
+    "7c0341c3b3b7",
+    "ae3327984c8f",
+    "2b07fc3bca6c",
+    "204e6233079f",
+    "fa6be490ea8c",
+    "bf6871c91fcb",
+    "cf855ee8791c"
+  ]
+}
